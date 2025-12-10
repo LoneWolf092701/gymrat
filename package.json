@@ -2,7 +2,7 @@
   "name": "gymrat",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://YOUR-USERNAME.github.io/gymrat",
+  "homepage": "https://LoneWolf092701.io/gymrat",
   "dependencies": {
     "@dataconnect/generated": "file:src/dataconnect-generated",
     "@testing-library/dom": "^10.4.1",
