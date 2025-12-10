@@ -62,12 +62,12 @@ const Login = () => {
             </button>
           </form>
           
-          <div style={styles.credentials}>
+          {/* <div style={styles.credentials}>
             <p style={styles.credTitle}>Test Credentials:</p>
             <p>User 1: user1 / pass1</p>
             <p>User 2: user2 / pass2</p>
             <p>User 3: user3 / pass3</p>
-          </div>
+          </div> */}
         </div>
       </div>
     </div>
